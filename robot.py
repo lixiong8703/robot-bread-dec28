@@ -44,6 +44,9 @@ def draw_robot(d):
         d.ellipse(box(cx + 2, 300, cx + 16, 316), fill=(255, 255, 255))
     d.pieslice(box(468, 338, 558, 424), start=8, end=172, fill=(255, 214, 170))
     d.arc(box(468, 338, 558, 424), start=8, end=172, fill=CREAM, width=7 * S)
+    # Flour smudge wiped across the dark face screen: dusted, visibly.
+    d.ellipse(box(398, 262, 452, 292), fill=FLOUR)
+    d.ellipse(box(586, 384, 628, 408), fill=FLOUR)
     d.ellipse(box(408, 362, 456, 396), fill=PINK)
     d.ellipse(box(572, 362, 620, 396), fill=PINK)
     # Tilted chef hat, dusted with flour.
